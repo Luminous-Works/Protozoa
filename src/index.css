@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Public Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0d11;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Brushed E-mu Proteus Yellow Anodized Faceplate */
+.proteus-shell {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0) 14%, rgba(0, 0, 0, 0.08) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.03) 0px,
+      rgba(255, 255, 255, 0.03) 1px,
+      rgba(0, 0, 0, 0.025) 1px,
+      rgba(0, 0, 0, 0.025) 3px
+    ),
+    #f2c21a;
+}
+
+/* Brushed MPC Ruby Red Anodized Faceplate */
+.mpc-red-shell {
+  background:
+    linear-gradient(180deg, rgba(255, 210, 175, 0.14) 0%, rgba(255, 255, 255, 0) 16%, rgba(0, 0, 0, 0.22) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      rgba(0, 0, 0, 0.035) 1px,
+      rgba(0, 0, 0, 0.035) 3px
+    ),
+    linear-gradient(135deg, #c81e1e 0%, #991b1b 55%, #7f1d1d 100%);
+}
+
+/* Obsidian Black & Amber Anodized Faceplate */
+.obsidian-amber-shell {
+  background:
+    linear-gradient(180deg, rgba(255, 191, 0, 0.12) 0%, rgba(255, 255, 255, 0) 14%, rgba(0, 0, 0, 0.35) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 191, 0, 0.025) 0px,
+      rgba(255, 191, 0, 0.025) 1px,
+      rgba(0, 0, 0, 0.04) 1px,
+      rgba(0, 0, 0, 0.04) 3px
+    ),
+    linear-gradient(135deg, #18140c 0%, #0d0b07 55%, #050403 100%);
+}
+
+/* Cyan Laser Studio Anodized Faceplate */
+.cyan-laser-shell {
+  background:
+    linear-gradient(180deg, rgba(6, 182, 212, 0.16) 0%, rgba(255, 255, 255, 0) 14%, rgba(0, 0, 0, 0.28) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(6, 182, 212, 0.025) 0px,
+      rgba(6, 182, 212, 0.025) 1px,
+      rgba(0, 0, 0, 0.035) 1px,
+      rgba(0, 0, 0, 0.035) 3px
+    ),
+    linear-gradient(135deg, #082228 0%, #051419 55%, #02090b 100%);
+}
+
+/* Emerald Phosphor Workstation Faceplate */
+.emerald-phosphor-shell {
+  background:
+    linear-gradient(180deg, rgba(34, 197, 94, 0.16) 0%, rgba(255, 255, 255, 0) 14%, rgba(0, 0, 0, 0.28) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(34, 197, 94, 0.025) 0px,
+      rgba(34, 197, 94, 0.025) 1px,
+      rgba(0, 0, 0, 0.035) 1px,
+      rgba(0, 0, 0, 0.035) 3px
+    ),
+    linear-gradient(135deg, #052212 0%, #03140a 55%, #010a05 100%);
+}
+
+/* Quantum Violet Deep Space Faceplate */
+.violet-quantum-shell {
+  background:
+    linear-gradient(180deg, rgba(168, 85, 247, 0.16) 0%, rgba(255, 255, 255, 0) 14%, rgba(0, 0, 0, 0.28) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(168, 85, 247, 0.025) 0px,
+      rgba(168, 85, 247, 0.025) 1px,
+      rgba(0, 0, 0, 0.035) 1px,
+      rgba(0, 0, 0, 0.035) 3px
+    ),
+    linear-gradient(135deg, #1c0926 0%, #110518 55%, #08020c 100%);
+}
+
+/* Backlit E-mu Laser Green Dot-Matrix LCD */
+.proteus-lcd {
+  background:
+    radial-gradient(ellipse at 50% 45%, #0a2e16 0%, #051c0d 65%, #031107 100%);
+  box-shadow:
+    inset 0 2px 12px rgba(0, 0, 0, 0.85),
+    inset 0 0 28px rgba(34, 255, 102, 0.16),
+    0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.proteus-lcd-grid {
+  background-image:
+    linear-gradient(rgba(34, 255, 102, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 255, 102, 0.05) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Backlit MPC Ruby Red & Amber Dot-Matrix LCD */
+.mpc-red-lcd {
+  background:
+    radial-gradient(ellipse at 50% 45%, #34080e 0%, #1c0307 65%, #100103 100%);
+  box-shadow:
+    inset 0 2px 12px rgba(0, 0, 0, 0.88),
+    inset 0 0 28px rgba(245, 158, 11, 0.16),
+    0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.mpc-red-lcd-grid {
+  background-image:
+    linear-gradient(rgba(251, 191, 36, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(251, 191, 36, 0.055) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Obsidian Amber Dot-Matrix LCD */
+.obsidian-amber-lcd {
+  background:
+    radial-gradient(ellipse at 50% 45%, #2a1b05 0%, #160e02 65%, #0b0701 100%);
+  box-shadow:
+    inset 0 2px 12px rgba(0, 0, 0, 0.9),
+    inset 0 0 28px rgba(245, 158, 11, 0.22),
+    0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.obsidian-amber-lcd-grid {
+  background-image:
+    linear-gradient(rgba(245, 158, 11, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 158, 11, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Cyan Laser Dot-Matrix LCD with Goldenrod rim aura */
+.cyan-laser-lcd {
+  background:
+    radial-gradient(ellipse at 50% 45%, #03262b 0%, #011418 65%, #00080a 100%);
+  box-shadow:
+    inset 0 2px 12px rgba(0, 0, 0, 0.9),
+    inset 0 0 28px rgba(13, 231, 250, 0.24),
+    inset 0 -2px 16px rgba(236, 179, 21, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.cyan-laser-lcd-grid {
+  background-image:
+    linear-gradient(rgba(13, 231, 250, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 231, 250, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Emerald Phosphor Dot-Matrix LCD */
+.emerald-phosphor-lcd {
+  background:
+    radial-gradient(ellipse at 50% 45%, #042410 0%, #021408 65%, #010a04 100%);
+  box-shadow:
+    inset 0 2px 12px rgba(0, 0, 0, 0.9),
+    inset 0 0 28px rgba(18, 245, 93, 0.22),
+    0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.emerald-phosphor-lcd-grid {
+  background-image:
+    linear-gradient(rgba(18, 245, 93, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 245, 93, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Quantum Violet Dot-Matrix LCD with Electric Magenta aura */
+.violet-quantum-lcd {
+  background:
+    radial-gradient(ellipse at 50% 45%, #240836 0%, #13041b 65%, #0a020d 100%);
+  box-shadow:
+    inset 0 2px 12px rgba(0, 0, 0, 0.9),
+    inset 0 0 28px rgba(249, 46, 220, 0.22),
+    inset 0 -2px 16px rgba(129, 31, 238, 0.24),
+    0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.violet-quantum-lcd-grid {
+  background-image:
+    linear-gradient(rgba(249, 46, 220, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(249, 46, 220, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #10141c;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b3242;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d465b;
+}

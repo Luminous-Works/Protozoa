@@ -1,0 +1,8 @@
+{
+  "name": "PROTOZOA v. 1.0.1",
+  "description": "Open MPC ARMv7 VST2 sampler \u0026 4-pole SSM2044 ZDF synthesizer with E-mu Proteus yellow hardware faceplate, backlit LCD skin, real-time MIDI sequencing, and Internet Archive sample scouring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
